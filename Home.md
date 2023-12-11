@@ -3,4 +3,6 @@
 
 # What is Finance Friend? 
 
-Finance Friend is a finance helper that will keep any values that have been logged for expenses and savings. With these values it will show a plausible savings plan.
+Finance Friend is a finance helper that will keep any values that have been logged for expenses and savings. 
+
+#What is Finance Friend For?
