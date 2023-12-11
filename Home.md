@@ -11,7 +11,7 @@ Finance Friend is designed to do the following:
 * Take in key-values such as expenses/savings.
 * Calculate total expenses
 * Use the values in the 50/30/20 algorithm.
-* Give a *plausible* savings plan based on the user's inputs.
+* Give a **plausible** savings plan based on the user's inputs.
 * Give tips on predetermined questions that **most** people struggle with.
 
 # What Problem Does Finance Friend Solve?
