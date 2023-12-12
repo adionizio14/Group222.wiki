@@ -15,3 +15,5 @@ Finance Friend is designed to do the following:
 * Give tips on predetermined questions that **most** people struggle with.
 
 # What Problem Does Finance Friend Solve?
+
+
