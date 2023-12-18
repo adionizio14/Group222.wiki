@@ -1,5 +1,5 @@
 # Finance Friend  
-![src/finance-friend-logo.png](https://github.com/adionizio14/Group222/blob/main/src/finance-friend-logo.png)
+![Logo](https://github.com/adionizio14/Group222/blob/main/docs/pictures/logo.png)
 
 # What is Finance Friend? 
 
@@ -19,6 +19,7 @@ Finance Friend is designed to do the following:
 # Finance Friend Full Stack Process
 This product Finance Friend was developed under a full stack software development method in which we had front elements: a web server developed in HTML, CSS, JavaScript and a mobile app created under a UI tool that generates React Native code, Thunkable. The backend piece of the product is under Google Firebase. Below is a diagram of the full stack application. 
 
+![Full Stack Diagram](https://github.com/adionizio14/Group222/blob/main/docs/pictures/Full%20Stack%20Diagram.png)
 
 
 # App Features
