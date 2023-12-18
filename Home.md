@@ -51,11 +51,14 @@ This product Finance Friend was developed under a full stack software developmen
 ## Tips Screen 
 
 ![Tips Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/tips.PNG)
+![Tips Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/tips_blocks.png)
 
 ## Input and Viewed Saved Money Feature
 
 ![Input Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/input_saved.PNG)
 ![View Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/view_saved.PNG)
+![Input Blocks 1](https://github.com/adionizio14/Group222/blob/main/docs/pictures/input_saved_blocks1.png)
+![Input Blocks 1](https://github.com/adionizio14/Group222/blob/main/docs/pictures/input_saved_blocks2.png)
 
 # Backend Schema
 
