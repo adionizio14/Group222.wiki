@@ -16,4 +16,22 @@ Finance Friend is designed to do the following:
 
 # What Problem Does Finance Friend Solve?
 
+# Finance Friend Full Stack Diagram
+
+# App Features
+
+## Savings Screen 
+
+## Expenses Screen
+
+## 50/30/20 Screen
+
+## Tips Screen 
+
+## Input and Viewed Saved Money Feature
+
+# Backend 
+
+# Website 
+
 
