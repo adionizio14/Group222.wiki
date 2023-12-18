@@ -16,7 +16,10 @@ Finance Friend is designed to do the following:
 
 # What Problem Does Finance Friend Solve?
 
-# Finance Friend Full Stack Diagram
+# Finance Friend Full Stack Process
+This product Finance Friend was developed under a full stack software development method in which we had front elements: a web server developed in HTML, CSS, JavaScript and a mobile app created under a UI tool that generates React Native code, Thunkable. The backend piece of the product is under Google Firebase. Below is a diagram of the full stack application. 
+
+
 
 # App Features
 
