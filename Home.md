@@ -24,6 +24,8 @@ This product Finance Friend was developed under a full stack software developmen
 
 # App Features
 
+## Sign in/ Sign up
+
 ## Savings Screen 
 
 ## Expenses Screen
