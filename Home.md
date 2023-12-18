@@ -29,20 +29,24 @@ This product Finance Friend was developed under a full stack software developmen
 ![Sign In Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signin.PNG)
 ![Sign Up Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signup.PNG)
 
-![Sign In Screen Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signin_blocks.PNG)
-![Sign Up Screen Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signup_blocks.PNG)
+![Sign In Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signin_blocks.png)
+![Sign Up Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signup_blocks.png)
 
 ## Savings Screen
 
 ![Savings Plan Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/savingsplan.PNG)
+![Savings Plan Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/savingsplan_blocks.png)
 
 ## Expenses Screen
 
 ![Expenses Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/expenses.PNG)
+![Expenses Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/expenses_blocks.png)
 
 ## 50/30/20 Screen
 
 ![50/30/20 Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/50_30_20.PNG)
+![50/30/20 Blocks 1](https://github.com/adionizio14/Group222/blob/main/docs/pictures/50_30_20_blocks1.png)
+![50/30/20 Blocks 2](https://github.com/adionizio14/Group222/blob/main/docs/pictures/50_30_20_blocks2.png)
 
 ## Tips Screen 
 
