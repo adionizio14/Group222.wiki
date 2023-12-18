@@ -29,6 +29,9 @@ This product Finance Friend was developed under a full stack software developmen
 ![Sign In Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signin.PNG)
 ![Sign Up Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signup.PNG)
 
+![Sign In Screen Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signin_blocks.PNG)
+![Sign Up Screen Blocks](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signup_blocks.PNG)
+
 ## Savings Screen
 
 ![Savings Plan Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/savingsplan.PNG)
