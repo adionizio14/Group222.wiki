@@ -26,15 +26,29 @@ This product Finance Friend was developed under a full stack software developmen
 
 ## Sign in/ Sign up
 
-## Savings Screen 
+![Sign In Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signin.PNG)
+![Sign Up Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/signup.PNG)
+
+## Savings Screen
+
+![Savings Plan Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/savingsplan.PNG)
 
 ## Expenses Screen
 
+![Expenses Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/expenses.PNG)
+
 ## 50/30/20 Screen
+
+![50/30/20 Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/50_30_20.PNG)
 
 ## Tips Screen 
 
+![Tips Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/tips.PNG)
+
 ## Input and Viewed Saved Money Feature
+
+![Input Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/input_saved.PNG)
+![View Screen](https://github.com/adionizio14/Group222/blob/main/docs/pictures/view_saved.PNG)
 
 # Backend Schema
 
